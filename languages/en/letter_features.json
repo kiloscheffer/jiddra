@@ -1,0 +1,262 @@
+{
+    "a": {
+        "Frequency": 8.167,
+        "Vowel": 1, "VowelHard": 0, "VowelSoft": 0, "VowelFront": 0, "VowelBack": 0, "VowelCentral": 1,
+        "VowelLow": 1, "VowelMid": 0, "VowelHigh": 0, "VowelRounded": 0, "VowelUnrounded": 1,
+        "Consonant": 0, "ConsonantPalatalizable": 0, "ConsonantSonorant": 0, "ConsonantNasal": 0,
+        "ConsonantStop": 0, "ConsonantVoiceless": 0, "ConsonantVoiced": 0, "ConsonantFricative": 0,
+        "ConsonantSibilant": 0, "ConsonantApproximant": 0, "ConsonantLateral": 0, "ConsonantRhotic": 0,
+        "ConsonantBilabial": 0, "ConsonantLabiodental": 0, "ConsonantAlveolar": 0, "ConsonantVelar": 0,
+        "ConsonantGlottal": 0, "ConsonantPalatal": 0
+    },
+    "b": {
+        "Frequency": 1.492,
+        "Vowel": 0, "VowelHard": 0, "VowelSoft": 0, "VowelFront": 0, "VowelBack": 0, "VowelCentral": 0,
+        "VowelLow": 0, "VowelMid": 0, "VowelHigh": 0, "VowelRounded": 0, "VowelUnrounded": 0,
+        "Consonant": 1, "ConsonantPalatalizable": 0, "ConsonantSonorant": 0, "ConsonantNasal": 0,
+        "ConsonantStop": 1, "ConsonantVoiceless": 0, "ConsonantVoiced": 1, "ConsonantFricative": 0,
+        "ConsonantSibilant": 0, "ConsonantApproximant": 0, "ConsonantLateral": 0, "ConsonantRhotic": 0,
+        "ConsonantBilabial": 1, "ConsonantLabiodental": 0, "ConsonantAlveolar": 0, "ConsonantVelar": 0,
+        "ConsonantGlottal": 0, "ConsonantPalatal": 0
+    },
+    "c": {
+        "Frequency": 2.782,
+        "Vowel": 0, "VowelHard": 0, "VowelSoft": 0, "VowelFront": 0, "VowelBack": 0, "VowelCentral": 0,
+        "VowelLow": 0, "VowelMid": 0, "VowelHigh": 0, "VowelRounded": 0, "VowelUnrounded": 0,
+        "Consonant": 1, "ConsonantPalatalizable": 0, "ConsonantSonorant": 0, "ConsonantNasal": 0,
+        "ConsonantStop": 1, "ConsonantVoiceless": 1, "ConsonantVoiced": 0, "ConsonantFricative": 0,
+        "ConsonantSibilant": 0, "ConsonantApproximant": 0, "ConsonantLateral": 0, "ConsonantRhotic": 0,
+        "ConsonantBilabial": 0, "ConsonantLabiodental": 0, "ConsonantAlveolar": 0, "ConsonantVelar": 1,
+        "ConsonantGlottal": 0, "ConsonantPalatal": 0
+    },
+    "d": {
+        "Frequency": 4.253,
+        "Vowel": 0, "VowelHard": 0, "VowelSoft": 0, "VowelFront": 0, "VowelBack": 0, "VowelCentral": 0,
+        "VowelLow": 0, "VowelMid": 0, "VowelHigh": 0, "VowelRounded": 0, "VowelUnrounded": 0,
+        "Consonant": 1, "ConsonantPalatalizable": 0, "ConsonantSonorant": 0, "ConsonantNasal": 0,
+        "ConsonantStop": 1, "ConsonantVoiceless": 0, "ConsonantVoiced": 1, "ConsonantFricative": 0,
+        "ConsonantSibilant": 0, "ConsonantApproximant": 0, "ConsonantLateral": 0, "ConsonantRhotic": 0,
+        "ConsonantBilabial": 0, "ConsonantLabiodental": 0, "ConsonantAlveolar": 1, "ConsonantVelar": 0,
+        "ConsonantGlottal": 0, "ConsonantPalatal": 0
+    },
+    "e": {
+        "Frequency": 12.702,
+        "Vowel": 1, "VowelHard": 0, "VowelSoft": 0, "VowelFront": 1, "VowelBack": 0, "VowelCentral": 0,
+        "VowelLow": 0, "VowelMid": 1, "VowelHigh": 0, "VowelRounded": 0, "VowelUnrounded": 1,
+        "Consonant": 0, "ConsonantPalatalizable": 0, "ConsonantSonorant": 0, "ConsonantNasal": 0,
+        "ConsonantStop": 0, "ConsonantVoiceless": 0, "ConsonantVoiced": 0, "ConsonantFricative": 0,
+        "ConsonantSibilant": 0, "ConsonantApproximant": 0, "ConsonantLateral": 0, "ConsonantRhotic": 0,
+        "ConsonantBilabial": 0, "ConsonantLabiodental": 0, "ConsonantAlveolar": 0, "ConsonantVelar": 0,
+        "ConsonantGlottal": 0, "ConsonantPalatal": 0
+    },
+    "f": {
+        "Frequency": 2.228,
+        "Vowel": 0, "VowelHard": 0, "VowelSoft": 0, "VowelFront": 0, "VowelBack": 0, "VowelCentral": 0,
+        "VowelLow": 0, "VowelMid": 0, "VowelHigh": 0, "VowelRounded": 0, "VowelUnrounded": 0,
+        "Consonant": 1, "ConsonantPalatalizable": 0, "ConsonantSonorant": 0, "ConsonantNasal": 0,
+        "ConsonantStop": 0, "ConsonantVoiceless": 1, "ConsonantVoiced": 0, "ConsonantFricative": 1,
+        "ConsonantSibilant": 0, "ConsonantApproximant": 0, "ConsonantLateral": 0, "ConsonantRhotic": 0,
+        "ConsonantBilabial": 0, "ConsonantLabiodental": 1, "ConsonantAlveolar": 0, "ConsonantVelar": 0,
+        "ConsonantGlottal": 0, "ConsonantPalatal": 0
+    },
+    "g": {
+        "Frequency": 2.015,
+        "Vowel": 0, "VowelHard": 0, "VowelSoft": 0, "VowelFront": 0, "VowelBack": 0, "VowelCentral": 0,
+        "VowelLow": 0, "VowelMid": 0, "VowelHigh": 0, "VowelRounded": 0, "VowelUnrounded": 0,
+        "Consonant": 1, "ConsonantPalatalizable": 0, "ConsonantSonorant": 0, "ConsonantNasal": 0,
+        "ConsonantStop": 1, "ConsonantVoiceless": 0, "ConsonantVoiced": 1, "ConsonantFricative": 0,
+        "ConsonantSibilant": 0, "ConsonantApproximant": 0, "ConsonantLateral": 0, "ConsonantRhotic": 0,
+        "ConsonantBilabial": 0, "ConsonantLabiodental": 0, "ConsonantAlveolar": 0, "ConsonantVelar": 1,
+        "ConsonantGlottal": 0, "ConsonantPalatal": 0
+    },
+    "h": {
+        "Frequency": 6.094,
+        "Vowel": 0, "VowelHard": 0, "VowelSoft": 0, "VowelFront": 0, "VowelBack": 0, "VowelCentral": 0,
+        "VowelLow": 0, "VowelMid": 0, "VowelHigh": 0, "VowelRounded": 0, "VowelUnrounded": 0,
+        "Consonant": 1, "ConsonantPalatalizable": 0, "ConsonantSonorant": 0, "ConsonantNasal": 0,
+        "ConsonantStop": 0, "ConsonantVoiceless": 1, "ConsonantVoiced": 0, "ConsonantFricative": 1,
+        "ConsonantSibilant": 0, "ConsonantApproximant": 0, "ConsonantLateral": 0, "ConsonantRhotic": 0,
+        "ConsonantBilabial": 0, "ConsonantLabiodental": 0, "ConsonantAlveolar": 0, "ConsonantVelar": 0,
+        "ConsonantGlottal": 1, "ConsonantPalatal": 0
+    },
+    "i": {
+        "Frequency": 6.966,
+        "Vowel": 1, "VowelHard": 0, "VowelSoft": 0, "VowelFront": 1, "VowelBack": 0, "VowelCentral": 0,
+        "VowelLow": 0, "VowelMid": 0, "VowelHigh": 1, "VowelRounded": 0, "VowelUnrounded": 1,
+        "Consonant": 0, "ConsonantPalatalizable": 0, "ConsonantSonorant": 0, "ConsonantNasal": 0,
+        "ConsonantStop": 0, "ConsonantVoiceless": 0, "ConsonantVoiced": 0, "ConsonantFricative": 0,
+        "ConsonantSibilant": 0, "ConsonantApproximant": 0, "ConsonantLateral": 0, "ConsonantRhotic": 0,
+        "ConsonantBilabial": 0, "ConsonantLabiodental": 0, "ConsonantAlveolar": 0, "ConsonantVelar": 0,
+        "ConsonantGlottal": 0, "ConsonantPalatal": 0
+    },
+    "j": {
+        "Frequency": 0.153,
+        "Vowel": 0, "VowelHard": 0, "VowelSoft": 0, "VowelFront": 0, "VowelBack": 0, "VowelCentral": 0,
+        "VowelLow": 0, "VowelMid": 0, "VowelHigh": 0, "VowelRounded": 0, "VowelUnrounded": 0,
+        "Consonant": 1, "ConsonantPalatalizable": 0, "ConsonantSonorant": 0, "ConsonantNasal": 0,
+        "ConsonantStop": 1, "ConsonantVoiceless": 0, "ConsonantVoiced": 1, "ConsonantFricative": 1,
+        "ConsonantSibilant": 1, "ConsonantApproximant": 0, "ConsonantLateral": 0, "ConsonantRhotic": 0,
+        "ConsonantBilabial": 0, "ConsonantLabiodental": 0, "ConsonantAlveolar": 1, "ConsonantVelar": 0,
+        "ConsonantGlottal": 0, "ConsonantPalatal": 0
+    },
+    "k": {
+        "Frequency": 0.772,
+        "Vowel": 0, "VowelHard": 0, "VowelSoft": 0, "VowelFront": 0, "VowelBack": 0, "VowelCentral": 0,
+        "VowelLow": 0, "VowelMid": 0, "VowelHigh": 0, "VowelRounded": 0, "VowelUnrounded": 0,
+        "Consonant": 1, "ConsonantPalatalizable": 0, "ConsonantSonorant": 0, "ConsonantNasal": 0,
+        "ConsonantStop": 1, "ConsonantVoiceless": 1, "ConsonantVoiced": 0, "ConsonantFricative": 0,
+        "ConsonantSibilant": 0, "ConsonantApproximant": 0, "ConsonantLateral": 0, "ConsonantRhotic": 0,
+        "ConsonantBilabial": 0, "ConsonantLabiodental": 0, "ConsonantAlveolar": 0, "ConsonantVelar": 1,
+        "ConsonantGlottal": 0, "ConsonantPalatal": 0
+    },
+    "l": {
+        "Frequency": 4.025,
+        "Vowel": 0, "VowelHard": 0, "VowelSoft": 0, "VowelFront": 0, "VowelBack": 0, "VowelCentral": 0,
+        "VowelLow": 0, "VowelMid": 0, "VowelHigh": 0, "VowelRounded": 0, "VowelUnrounded": 0,
+        "Consonant": 1, "ConsonantPalatalizable": 0, "ConsonantSonorant": 1, "ConsonantNasal": 0,
+        "ConsonantStop": 0, "ConsonantVoiceless": 0, "ConsonantVoiced": 1, "ConsonantFricative": 0,
+        "ConsonantSibilant": 0, "ConsonantApproximant": 1, "ConsonantLateral": 1, "ConsonantRhotic": 0,
+        "ConsonantBilabial": 0, "ConsonantLabiodental": 0, "ConsonantAlveolar": 1, "ConsonantVelar": 0,
+        "ConsonantGlottal": 0, "ConsonantPalatal": 0
+    },
+    "m": {
+        "Frequency": 2.406,
+        "Vowel": 0, "VowelHard": 0, "VowelSoft": 0, "VowelFront": 0, "VowelBack": 0, "VowelCentral": 0,
+        "VowelLow": 0, "VowelMid": 0, "VowelHigh": 0, "VowelRounded": 0, "VowelUnrounded": 0,
+        "Consonant": 1, "ConsonantPalatalizable": 0, "ConsonantSonorant": 1, "ConsonantNasal": 1,
+        "ConsonantStop": 0, "ConsonantVoiceless": 0, "ConsonantVoiced": 1, "ConsonantFricative": 0,
+        "ConsonantSibilant": 0, "ConsonantApproximant": 0, "ConsonantLateral": 0, "ConsonantRhotic": 0,
+        "ConsonantBilabial": 1, "ConsonantLabiodental": 0, "ConsonantAlveolar": 0, "ConsonantVelar": 0,
+        "ConsonantGlottal": 0, "ConsonantPalatal": 0
+    },
+    "n": {
+        "Frequency": 6.749,
+        "Vowel": 0, "VowelHard": 0, "VowelSoft": 0, "VowelFront": 0, "VowelBack": 0, "VowelCentral": 0,
+        "VowelLow": 0, "VowelMid": 0, "VowelHigh": 0, "VowelRounded": 0, "VowelUnrounded": 0,
+        "Consonant": 1, "ConsonantPalatalizable": 0, "ConsonantSonorant": 1, "ConsonantNasal": 1,
+        "ConsonantStop": 0, "ConsonantVoiceless": 0, "ConsonantVoiced": 1, "ConsonantFricative": 0,
+        "ConsonantSibilant": 0, "ConsonantApproximant": 0, "ConsonantLateral": 0, "ConsonantRhotic": 0,
+        "ConsonantBilabial": 0, "ConsonantLabiodental": 0, "ConsonantAlveolar": 1, "ConsonantVelar": 0,
+        "ConsonantGlottal": 0, "ConsonantPalatal": 0
+    },
+    "o": {
+        "Frequency": 7.507,
+        "Vowel": 1, "VowelHard": 0, "VowelSoft": 0, "VowelFront": 0, "VowelBack": 1, "VowelCentral": 0,
+        "VowelLow": 0, "VowelMid": 1, "VowelHigh": 0, "VowelRounded": 1, "VowelUnrounded": 0,
+        "Consonant": 0, "ConsonantPalatalizable": 0, "ConsonantSonorant": 0, "ConsonantNasal": 0,
+        "ConsonantStop": 0, "ConsonantVoiceless": 0, "ConsonantVoiced": 0, "ConsonantFricative": 0,
+        "ConsonantSibilant": 0, "ConsonantApproximant": 0, "ConsonantLateral": 0, "ConsonantRhotic": 0,
+        "ConsonantBilabial": 0, "ConsonantLabiodental": 0, "ConsonantAlveolar": 0, "ConsonantVelar": 0,
+        "ConsonantGlottal": 0, "ConsonantPalatal": 0
+    },
+    "p": {
+        "Frequency": 1.929,
+        "Vowel": 0, "VowelHard": 0, "VowelSoft": 0, "VowelFront": 0, "VowelBack": 0, "VowelCentral": 0,
+        "VowelLow": 0, "VowelMid": 0, "VowelHigh": 0, "VowelRounded": 0, "VowelUnrounded": 0,
+        "Consonant": 1, "ConsonantPalatalizable": 0, "ConsonantSonorant": 0, "ConsonantNasal": 0,
+        "ConsonantStop": 1, "ConsonantVoiceless": 1, "ConsonantVoiced": 0, "ConsonantFricative": 0,
+        "ConsonantSibilant": 0, "ConsonantApproximant": 0, "ConsonantLateral": 0, "ConsonantRhotic": 0,
+        "ConsonantBilabial": 1, "ConsonantLabiodental": 0, "ConsonantAlveolar": 0, "ConsonantVelar": 0,
+        "ConsonantGlottal": 0, "ConsonantPalatal": 0
+    },
+    "q": {
+        "Frequency": 0.095,
+        "Vowel": 0, "VowelHard": 0, "VowelSoft": 0, "VowelFront": 0, "VowelBack": 0, "VowelCentral": 0,
+        "VowelLow": 0, "VowelMid": 0, "VowelHigh": 0, "VowelRounded": 0, "VowelUnrounded": 0,
+        "Consonant": 1, "ConsonantPalatalizable": 0, "ConsonantSonorant": 0, "ConsonantNasal": 0,
+        "ConsonantStop": 1, "ConsonantVoiceless": 1, "ConsonantVoiced": 0, "ConsonantFricative": 0,
+        "ConsonantSibilant": 0, "ConsonantApproximant": 0, "ConsonantLateral": 0, "ConsonantRhotic": 0,
+        "ConsonantBilabial": 0, "ConsonantLabiodental": 0, "ConsonantAlveolar": 0, "ConsonantVelar": 1,
+        "ConsonantGlottal": 0, "ConsonantPalatal": 0
+    },
+    "r": {
+        "Frequency": 5.987,
+        "Vowel": 0, "VowelHard": 0, "VowelSoft": 0, "VowelFront": 0, "VowelBack": 0, "VowelCentral": 0,
+        "VowelLow": 0, "VowelMid": 0, "VowelHigh": 0, "VowelRounded": 0, "VowelUnrounded": 0,
+        "Consonant": 1, "ConsonantPalatalizable": 0, "ConsonantSonorant": 1, "ConsonantNasal": 0,
+        "ConsonantStop": 0, "ConsonantVoiceless": 0, "ConsonantVoiced": 1, "ConsonantFricative": 0,
+        "ConsonantSibilant": 0, "ConsonantApproximant": 1, "ConsonantLateral": 0, "ConsonantRhotic": 1,
+        "ConsonantBilabial": 0, "ConsonantLabiodental": 0, "ConsonantAlveolar": 1, "ConsonantVelar": 0,
+        "ConsonantGlottal": 0, "ConsonantPalatal": 0
+    },
+    "s": {
+        "Frequency": 6.327,
+        "Vowel": 0, "VowelHard": 0, "VowelSoft": 0, "VowelFront": 0, "VowelBack": 0, "VowelCentral": 0,
+        "VowelLow": 0, "VowelMid": 0, "VowelHigh": 0, "VowelRounded": 0, "VowelUnrounded": 0,
+        "Consonant": 1, "ConsonantPalatalizable": 0, "ConsonantSonorant": 0, "ConsonantNasal": 0,
+        "ConsonantStop": 0, "ConsonantVoiceless": 1, "ConsonantVoiced": 0, "ConsonantFricative": 1,
+        "ConsonantSibilant": 1, "ConsonantApproximant": 0, "ConsonantLateral": 0, "ConsonantRhotic": 0,
+        "ConsonantBilabial": 0, "ConsonantLabiodental": 0, "ConsonantAlveolar": 1, "ConsonantVelar": 0,
+        "ConsonantGlottal": 0, "ConsonantPalatal": 0
+    },
+    "t": {
+        "Frequency": 9.056,
+        "Vowel": 0, "VowelHard": 0, "VowelSoft": 0, "VowelFront": 0, "VowelBack": 0, "VowelCentral": 0,
+        "VowelLow": 0, "VowelMid": 0, "VowelHigh": 0, "VowelRounded": 0, "VowelUnrounded": 0,
+        "Consonant": 1, "ConsonantPalatalizable": 0, "ConsonantSonorant": 0, "ConsonantNasal": 0,
+        "ConsonantStop": 1, "ConsonantVoiceless": 1, "ConsonantVoiced": 0, "ConsonantFricative": 0,
+        "ConsonantSibilant": 0, "ConsonantApproximant": 0, "ConsonantLateral": 0, "ConsonantRhotic": 0,
+        "ConsonantBilabial": 0, "ConsonantLabiodental": 0, "ConsonantAlveolar": 1, "ConsonantVelar": 0,
+        "ConsonantGlottal": 0, "ConsonantPalatal": 0
+    },
+    "u": {
+        "Frequency": 2.758,
+        "Vowel": 1, "VowelHard": 0, "VowelSoft": 0, "VowelFront": 0, "VowelBack": 1, "VowelCentral": 0,
+        "VowelLow": 0, "VowelMid": 0, "VowelHigh": 1, "VowelRounded": 1, "VowelUnrounded": 0,
+        "Consonant": 0, "ConsonantPalatalizable": 0, "ConsonantSonorant": 0, "ConsonantNasal": 0,
+        "ConsonantStop": 0, "ConsonantVoiceless": 0, "ConsonantVoiced": 0, "ConsonantFricative": 0,
+        "ConsonantSibilant": 0, "ConsonantApproximant": 0, "ConsonantLateral": 0, "ConsonantRhotic": 0,
+        "ConsonantBilabial": 0, "ConsonantLabiodental": 0, "ConsonantAlveolar": 0, "ConsonantVelar": 0,
+        "ConsonantGlottal": 0, "ConsonantPalatal": 0
+    },
+    "v": {
+        "Frequency": 0.978,
+        "Vowel": 0, "VowelHard": 0, "VowelSoft": 0, "VowelFront": 0, "VowelBack": 0, "VowelCentral": 0,
+        "VowelLow": 0, "VowelMid": 0, "VowelHigh": 0, "VowelRounded": 0, "VowelUnrounded": 0,
+        "Consonant": 1, "ConsonantPalatalizable": 0, "ConsonantSonorant": 0, "ConsonantNasal": 0,
+        "ConsonantStop": 0, "ConsonantVoiceless": 0, "ConsonantVoiced": 1, "ConsonantFricative": 1,
+        "ConsonantSibilant": 0, "ConsonantApproximant": 0, "ConsonantLateral": 0, "ConsonantRhotic": 0,
+        "ConsonantBilabial": 0, "ConsonantLabiodental": 1, "ConsonantAlveolar": 0, "ConsonantVelar": 0,
+        "ConsonantGlottal": 0, "ConsonantPalatal": 0
+    },
+    "w": {
+        "Frequency": 2.360,
+        "Vowel": 0, "VowelHard": 0, "VowelSoft": 0, "VowelFront": 0, "VowelBack": 0, "VowelCentral": 0,
+        "VowelLow": 0, "VowelMid": 0, "VowelHigh": 0, "VowelRounded": 0, "VowelUnrounded": 0,
+        "Consonant": 1, "ConsonantPalatalizable": 0, "ConsonantSonorant": 1, "ConsonantNasal": 0,
+        "ConsonantStop": 0, "ConsonantVoiceless": 0, "ConsonantVoiced": 1, "ConsonantFricative": 0,
+        "ConsonantSibilant": 0, "ConsonantApproximant": 1, "ConsonantLateral": 0, "ConsonantRhotic": 0,
+        "ConsonantBilabial": 1, "ConsonantLabiodental": 0, "ConsonantAlveolar": 0, "ConsonantVelar": 0,
+        "ConsonantGlottal": 0, "ConsonantPalatal": 0
+    },
+    "x": {
+        "Frequency": 0.150,
+        "Vowel": 0, "VowelHard": 0, "VowelSoft": 0, "VowelFront": 0, "VowelBack": 0, "VowelCentral": 0,
+        "VowelLow": 0, "VowelMid": 0, "VowelHigh": 0, "VowelRounded": 0, "VowelUnrounded": 0,
+        "Consonant": 1, "ConsonantPalatalizable": 0, "ConsonantSonorant": 0, "ConsonantNasal": 0,
+        "ConsonantStop": 0, "ConsonantVoiceless": 1, "ConsonantVoiced": 0, "ConsonantFricative": 0,
+        "ConsonantSibilant": 0, "ConsonantApproximant": 0, "ConsonantLateral": 0, "ConsonantRhotic": 0,
+        "ConsonantBilabial": 0, "ConsonantLabiodental": 0, "ConsonantAlveolar": 0, "ConsonantVelar": 0,
+        "ConsonantGlottal": 0, "ConsonantPalatal": 0
+    },
+    "y": {
+        "Frequency": 1.974,
+        "Vowel": 1, "VowelHard": 0, "VowelSoft": 0, "VowelFront": 1, "VowelBack": 0, "VowelCentral": 0,
+        "VowelLow": 0, "VowelMid": 0, "VowelHigh": 1, "VowelRounded": 0, "VowelUnrounded": 1,
+        "Consonant": 0, "ConsonantPalatalizable": 0, "ConsonantSonorant": 0, "ConsonantNasal": 0,
+        "ConsonantStop": 0, "ConsonantVoiceless": 0, "ConsonantVoiced": 0, "ConsonantFricative": 0,
+        "ConsonantSibilant": 0, "ConsonantApproximant": 0, "ConsonantLateral": 0, "ConsonantRhotic": 0,
+        "ConsonantBilabial": 0, "ConsonantLabiodental": 0, "ConsonantAlveolar": 0, "ConsonantVelar": 0,
+        "ConsonantGlottal": 0, "ConsonantPalatal": 0
+    },
+    "z": {
+        "Frequency": 0.074,
+        "Vowel": 0, "VowelHard": 0, "VowelSoft": 0, "VowelFront": 0, "VowelBack": 0, "VowelCentral": 0,
+        "VowelLow": 0, "VowelMid": 0, "VowelHigh": 0, "VowelRounded": 0, "VowelUnrounded": 0,
+        "Consonant": 1, "ConsonantPalatalizable": 0, "ConsonantSonorant": 0, "ConsonantNasal": 0,
+        "ConsonantStop": 0, "ConsonantVoiceless": 0, "ConsonantVoiced": 1, "ConsonantFricative": 1,
+        "ConsonantSibilant": 1, "ConsonantApproximant": 0, "ConsonantLateral": 0, "ConsonantRhotic": 0,
+        "ConsonantBilabial": 0, "ConsonantLabiodental": 0, "ConsonantAlveolar": 1, "ConsonantVelar": 0,
+        "ConsonantGlottal": 0, "ConsonantPalatal": 0
+    }
+}

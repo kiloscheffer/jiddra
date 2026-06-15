@@ -1,0 +1,66 @@
+<!doctype html>
+<html lang="en">
+  <head>
+    <script async src="https://www.googletagmanager.com/gtag/js?id=G-K5E2L5DXNN"></script>
+    <script src="/assets/scripts/google-analytics.js"></script>
+    <meta charset="UTF-8" />
+
+    <title>Jiddra Cipher</title>
+    <meta name="description" content="Jiddra – A language-mimicking involutory cipher" />
+
+    <meta name="viewport" content="width=device-width, initial-scale=1.0, minimum-scale=1.0" />
+    <meta name="generator" content="Notepad'); DROP TABLE Generators;--" />
+
+    <link rel="preconnect" href="https://fonts.googleapis.com" />
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
+
+    <link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Barlow:wght@300;400&display=swap" />
+    <link rel="stylesheet" href="/assets/styles/modern-normalize.min.css" />
+    <link rel="stylesheet" href="/assets/styles/custom.css" />
+
+    <script defer src="/assets/scripts/jiddra.js"></script>
+  </head>
+
+  <body tabindex="-1">
+    <div class="container">
+      <h1>JIDDRA CIPHER</h1>
+
+      <div class="controls">
+        <select id="lang"></select>
+      </div>
+
+      <div class="panels">
+        <div class="panel">
+          <textarea id="input" placeholder="Type or paste text here..."></textarea>
+        </div>
+        <div class="swap-wrap">
+          <button class="swap-btn" id="swap-btn" title="Move result to input">
+            <svg class="swap-icon-h" width="24" height="24" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round">
+              <polyline points="11 5 5 12 11 19"></polyline>
+              <line x1="5" y1="12" x2="19" y2="12"></line>
+            </svg>
+            <svg class="swap-icon-v" width="24" height="24" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round">
+              <polyline points="5 11 12 5 19 11"></polyline>
+              <line x1="12" y1="5" x2="12" y2="19"></line>
+            </svg>
+          </button>
+        </div>
+        <div class="panel">
+          <div class="output-wrap">
+            <textarea id="output" class="output" readonly placeholder="Result appears here..."></textarea>
+            <button class="copy-btn" id="copy-btn" title="Copy to clipboard">
+              <svg id="icon-copy" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round">
+                <rect x="9" y="9" width="13" height="13" rx="2" ry="2"></rect>
+                <path d="M5 15H4a2 2 0 0 1-2-2V4a2 2 0 0 1 2-2h9a2 2 0 0 1 2 2v1"></path>
+              </svg>
+              <svg id="icon-check" viewBox="0 0 24 24" fill="none" stroke="#50fa7b" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" style="display: none">
+                <polyline points="20 6 9 17 4 12"></polyline>
+              </svg>
+            </button>
+          </div>
+        </div>
+      </div>
+      <div class="status" id="status"></div>
+    </div>
+  </body>
+</html>

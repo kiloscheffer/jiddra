@@ -1,0 +1,13 @@
+{
+    "code": "la",
+    "name": "Latin",
+    "sort": 7,
+    "alphabet": "abcdefghilmnopqrstuvxyz",
+    "alphabet_regex": "a-il-vx-z",
+    "cipher": {
+        "bigram_weight": 0.5,
+        "length_end_weight": 1,
+        "letter_demote": {"q": 0.05},
+        "penult_weight": 1
+    }
+}

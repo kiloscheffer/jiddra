@@ -1,0 +1,7 @@
+{
+    "code": "en",
+    "name": "English",
+    "sort": 1,
+    "alphabet": "abcdefghijklmnopqrstuvwxyz",
+    "alphabet_regex": "a-z"
+}

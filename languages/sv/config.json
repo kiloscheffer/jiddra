@@ -1,0 +1,15 @@
+{
+    "code": "sv",
+    "name": "Swedish",
+    "sort": 5,
+    "alphabet": "abcdefghijklmnopqrstuvwxyzåäö",
+    "alphabet_regex": "a-zåäö",
+    "cipher": {
+        "bigram_weight": 0.5,
+        "end_bigram_weight": 0.5,
+        "length_start_weight": 0,
+        "length_end_weight": 0,
+        "cont_weight": 0,
+        "penult_weight": 0.5
+    }
+}

@@ -1,0 +1,11 @@
+{
+    "code": "no",
+    "name": "Norwegian",
+    "sort": 6,
+    "alphabet": "abcdefghijklmnopqrstuvwxyzæøå",
+    "alphabet_regex": "a-zæøå",
+    "cipher": {
+        "length_end_weight": 0.5,
+        "penult_weight": 0
+    }
+}

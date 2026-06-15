@@ -1,0 +1,12 @@
+{
+    "code": "es",
+    "name": "Spanish",
+    "sort": 2,
+    "alphabet": "abcdefghijklmnopqrstuvwxyzáéíñóúü",
+    "alphabet_regex": "a-záéíñóúü",
+    "cipher": {
+        "length_start_weight": 0,
+        "length_end_weight": 0.5,
+        "letter_demote": {"q": 0.05}
+    }
+}

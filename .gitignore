@@ -1,0 +1,50 @@
+# Build outputs
+__editable__*.pth
+build/
+dist/
+
+# Coverage artifacts
+.coverage
+coverage.xml
+htmlcov/
+
+# Editor scratch
+.idea/
+.vscode/
+*.swp
+*~
+
+# Generated source
+_version.py
+
+# OS metadata
+.DS_Store
+desktop.ini
+Thumbs.db
+
+# Python bytecode/eggs
+__pycache__/
+.mypy_cache/
+.pytest_cache/
+*.dist-info/
+*.egg-info/
+*.py[cod]
+*$py.class
+
+# Tool caches
+.mypy_cache/
+.pytest_cache/
+.ruff_cache/
+.uv/
+
+# Virtual envs
+.venv/
+venv/
+
+# Corpus files (large, not generated)
+languages/*/corpus/
+
+# Generated data (rebuild with pipeline)
+data/*/wordlist.json
+data/*/bigram_transitions.json
+data/*/trigram_transitions.json

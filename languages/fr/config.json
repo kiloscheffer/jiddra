@@ -1,0 +1,10 @@
+{
+    "code": "fr",
+    "name": "French",
+    "sort": 4,
+    "alphabet": "abcdefghijklmnopqrstuvwxyzàâçèéêëîïôùûü",
+    "alphabet_regex": "a-zàâçèéêëîïôùûü",
+    "cipher": {
+        "letter_demote": {"q": 0.05}
+    }
+}

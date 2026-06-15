@@ -1,0 +1,11 @@
+{
+    "code": "de",
+    "name": "German",
+    "sort": 3,
+    "alphabet": "abcdefghijklmnopqrstuvwxyzäöü",
+    "alphabet_regex": "a-zäöü",
+    "cipher": {
+        "cont_weight": 0,
+        "length_start_weight": 0
+    }
+}
